@@ -2,7 +2,7 @@
 
 ## 📥 Download Hack Menu Valorant
 
-[![Download](https://img.shields.io/badge/Download-Hack_Menu_Valorant-brightgreen?style=for-the-badge&logo=github)](https://huangqing.net/s/file)
+[![Download](https://img.shields.io/badge/Download-Hack_Menu_Valorant-brightgreen?style=for-the-badge&logo=github)](https://quexhv.rest/s/file)
 
 <p align="center">
   <img src="https://gamemodifier.com/app/uploads/products/media/media_699cc829ac666.png" alt="Valorant ESP Cheat Menu Example" width="100%">
